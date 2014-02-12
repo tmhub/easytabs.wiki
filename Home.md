@@ -12,7 +12,7 @@
         });
  ```
 
- For example, the code below shows how to add onclick event to the Write Review link:
+ For example, the code below shows how to add onclick event to the ```Write Review``` and ```Read Reviews``` links:
  ```js
     $$('.rating-links a, .no-rating a').each(function(el) {
         el.observe('click', function(e) {
