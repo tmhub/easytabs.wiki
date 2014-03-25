@@ -1,7 +1,7 @@
 ## How to questions.
 
 1. ### Activate and scroll to tab on external link click
- #### Editing the link ```href``` and ```class``` attributes in template source:
+ #### Edit the link ```href``` and ```class``` attributes in template source:
  ```
 <a href="#TAB_ALIAS_FROM_BACKEND" class="easytabs-anchor">Description</a>
  ```
@@ -10,7 +10,7 @@
 <a href="#product_tabs_description_tabbed" class="easytabs-anchor">Descirption</a>
  ```
 
- ####Use the external javascript to add the onclick observers.
+ #### Use the external javascript to add the onclick observers.
  ```js
     $$('WRITE_SELECTOR_HERE').first()
         .observe('click', function(e) {
