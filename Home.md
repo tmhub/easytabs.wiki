@@ -2,7 +2,7 @@
 
 ### Activate and scroll to tab on external link click
  There are two possible ways to implement this feature:
- 1. ##### Edit the link ```href``` and ```class``` attributes in template source:
+ 1. ##### Edit the link `href` and `class` attributes in template source:
  ```
 <a href="#TAB_ALIAS_FROM_BACKEND" class="easytabs-anchor">Description</a>
  ```
