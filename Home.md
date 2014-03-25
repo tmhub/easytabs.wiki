@@ -1,9 +1,7 @@
 ## How to questions.
 
 1. ### Activate and scroll to tab on external link click
-
  #### Editing the link ```href``` and ```class``` attributes in template source:
-
  ```
 <a href="#TAB_ALIAS_FROM_BACKEND" class="easytabs-anchor">Description</a>
  ```
@@ -24,7 +22,6 @@
             easytabs.onclick(element , e, tab, scroll);
         });
  ```
-
  For example, the code below shows how to add onclick event to the ```Write Review``` and ```Read Reviews``` links:
  ```js
     $$('.rating-links a, .no-rating a').each(function(el) {
