@@ -41,3 +41,8 @@
         });
     });
  ```
+
+### Using public events to call javascript on tab activate or deativate
+ ```js
+
+ ```
