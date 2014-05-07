@@ -3,7 +3,7 @@
 1. [Activate and scroll to tab on external link click](#activate-and-scroll-to-tab-on-external-link-click)
  * [Edit the link `href` and `class` attributes in template source](#edit-the-link-href-and-class-attributes-in-template-source)
  * [Use the external javascript to add the onclick observers](#use-the-external-javascript-to-add-the-onclick-observers)
-2. [Using public events to call javascript on tab activate or deativate]()
+2. [Using public events to call javascript on tab activate or deativate](#using-public-events-to-call-javascript-on-tab-activate-or-deativate)
 
 ### Activate and scroll to tab on external link click
  There are two possible ways to implement this feature:
@@ -43,6 +43,13 @@
  ```
 
 ### Using public events to call javascript on tab activate or deativate
+ There are four public events are available to listen:
+  * easytabs:beforeActivate
+  * easytabs:afterActivate
+  * easytabs:beforeDeactivate
+  * easytabs:afterDeactivate
+
+ Usage example:
  ```js
 
  ```
