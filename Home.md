@@ -43,13 +43,19 @@
  ```
 
 ### Using public events to call javascript on tab activate or deativate
- There are four public events are available to listen:
+There are four public events are available to listen:
   * easytabs:beforeActivate
   * easytabs:afterActivate
   * easytabs:beforeDeactivate
   * easytabs:afterDeactivate
 
- Usage example:
+Example:
  ```js
+document.observe('easytabs:afterActivate', function(e) {
+    var tab      = e.memo.tab,        // string
+        content  = e.memo.content,    // dom element
+        easytabs = e.memo.easytabs;   // easytabs instance
 
+    console.log(tab + ':' + easytabs.getActivationCount(tab));
+});
  ```
