@@ -85,7 +85,7 @@ document.observe('easytabs:afterActivate', function(e) {
     </div>
   ```
 
- 3. ##### Replace native tabs from old template:
+ 3. ##### Replace native tabs with old template container:
   Find the following lines:
   ```php
     <div class="product-collateral toggle-content tabs">
