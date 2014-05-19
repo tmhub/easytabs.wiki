@@ -106,6 +106,7 @@ document.observe('easytabs:afterActivate', function(e) {
   ```php
     <div class="product-collateral">
     <?php foreach ($this->getChildGroup('detailed_info', 'getChildHtml') as $alias => $html):?>
+        <?php if (in_array($alias, array('reviews'))) : continue; endif; // use this to skip some tabs ?>
         <div class="box-collateral <?php echo "box-{$alias}"?>">
             <?php if ($title = $this->getChildData($alias, 'title')):?>
             <h2><?php echo $this->escapeHtml($title); ?></h2>
