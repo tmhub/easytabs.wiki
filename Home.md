@@ -68,7 +68,7 @@ document.observe('easytabs:afterActivate', function(e) {
 .product-view .tabs { display: none; }
   ```
 
- 2. ##### Remove tabs with `catalog/product/view.phtml` template
+ 2. ##### Remove tabs from `catalog/product/view.phtml` template
   Find the following lines and remove them:
   ```php
     <div class="product-collateral toggle-content tabs">
