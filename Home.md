@@ -5,6 +5,7 @@
  * [Use the external javascript to add the onclick observers](#use-the-external-javascript-to-add-the-onclick-observers)
 2. [Using public events to call javascript on tab activate or deativate](#using-public-events-to-call-javascript-on-tab-activate-or-deativate)
 3. [Disable native tabs in Magento 1.9 RWD theme](#disable-native-tabs-in-magento-19-rwd-theme)
+4. [Reccuring info tab](#reccuring-info-tab)
 
 ### Activate and scroll to tab on external link click
  There are two possible ways to implement this feature:
@@ -116,3 +117,18 @@ document.observe('easytabs:afterActivate', function(e) {
     <?php endforeach;?>
     </div>
   ```
+
+### Reccuring info tab
+Create new tab with following configuration:
+
+**General Details**
+* Title: `Recurring Profile`
+* Alias: `recurring_info`
+* Block Type: `Custom Block`
+* Sort Order: `10`
+* Status: `Enabled`
+
+**Widget Options**
+* Block: `payment/catalog_product_view_profile`
+* Template: `payment/catalog/product/view/profile/schedule.phtml`
+* Unset(reference::block_alias): `product.info::recurring_info`
