@@ -11,11 +11,11 @@
  There are two possible ways to implement this feature:
  1. ##### Edit the link `href` and `class` attributes in template source:
  ```
-<a href="#TAB_ALIAS_FROM_BACKEND" class="easytabs-anchor">Description</a>
+<a href="#TAB_ALIAS_FROM_BACKEND" class="easytabs-anchor easytabs-scroll">Description</a>
  ```
  For Example, the link below will activate the description tab:
  ```
-<a href="#product_tabs_description_tabbed" class="easytabs-anchor">Descirption</a>
+<a href="#product_tabs_description_tabbed" class="easytabs-anchor easytabs-scroll">Descirption</a>
  ```
 
  2. ##### Use the external javascript to add the onclick observers.
