@@ -6,7 +6,7 @@
 2. [Using public events to call javascript on tab activate or deativate](#using-public-events-to-call-javascript-on-tab-activate-or-deativate)
 3. [Disable native tabs in Magento 1.9 RWD theme](#disable-native-tabs-in-magento-19-rwd-theme)
 4. [Reccuring info tab](#reccuring-info-tab)
-5. [Dynamic tab titles](#dynamic-tab-titles)
+5. [Dynamic tab titles](#dynamic-block-titles)
 6. [Unset multiple blocks](#unset-multiple-blocks)
 
 ### Activate and scroll to tab on external link click
