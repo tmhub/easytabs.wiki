@@ -6,6 +6,8 @@
 2. [Using public events to call javascript on tab activate or deativate](#using-public-events-to-call-javascript-on-tab-activate-or-deativate)
 3. [Disable native tabs in Magento 1.9 RWD theme](#disable-native-tabs-in-magento-19-rwd-theme)
 4. [Reccuring info tab](#reccuring-info-tab)
+5. [Dynamic tab titles](#dynamic-tab-titles)
+6. [Unset multiple blocks](#unset-multiple-blocks)
 
 ### Activate and scroll to tab on external link click
  There are two possible ways to implement this feature:
@@ -132,3 +134,20 @@ Create new tab with following configuration:
 * Block: `payment/catalog_product_view_profile`
 * Template: `payment/catalog/product/view/profile/schedule.phtml`
 * Unset(reference::block_alias): `product.info::recurring_info`
+
+### Dynamic block titles
+Use `eval` directive to call block methods in tab title.
+
+Block | Dynamic Block Title
+---------| -----------------------------
+Tags | `Tags&nbsp;({{eval code="getCount()"}})`
+Reviews | `Reviews&nbsp;({{eval code="getReviewsCollection()->count()"}})`
+Askit | `Questions&nbsp;({{eval code="getCount()"}})`
+
+### Unset multiple blocks
+Use comma to unset multiple block from layout.
+
+Examples:
+
+1. `parent_block1::block_to_unset1,parent_block2::block_to_unset2`
+2. `right::catalog.product.related,product.info::related_products`
