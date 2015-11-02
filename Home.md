@@ -17,7 +17,7 @@
  ```
  For Example, the link below will activate the description tab:
  ```
-<a href="#product_tabs_description_tabbed" class="easytabs-anchor easytabs-scroll">Descirption</a>
+<a href="#product_tabs_description_tabbed" class="easytabs-anchor easytabs-scroll">Description</a>
  ```
 
  2. ##### Use the external javascript to add the onclick observers.
